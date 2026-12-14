@@ -27,8 +27,8 @@ lazy val scala3 = project
       "com.softwaremill.diffx" %% "diffx-core" % diffxVersion,
       "org.apache.datasketches" % "datasketches-java" % dataSketchesVersion,
       "org.scalatest" %% "scalatest-flatspec" % "3.2.20" % Test,
-      "dev.zio" %% "zio" % "2.1.27",
-      "dev.zio" %% "zio-test" % "2.1.27" % Test
+      "dev.zio" %% "zio" % "2.1.28",
+      "dev.zio" %% "zio-test" % "2.1.28" % Test
     )
   )
 
